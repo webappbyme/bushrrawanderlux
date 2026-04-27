@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderLux | Contact Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo"><i class="fas fa-globe-americas"></i><span>WanderLux</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="calculator.html">Trip Cost</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <h1>Contact WanderLux</h1>
+    <p>We'd love to hear from you. Start planning your dream journey today!</p>
+  </div>
+</section>
+
+<section class="contact-section reveal">
+  <div class="container">
+    <div class="contact-wrapper">
+      <div class="contact-info-card">
+        <h3><i class="fas fa-map-pin"></i> Visit Our Office</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, Downtown</p>
+        <p>New York, NY 10001, United States</p>
+        
+        <h3><i class="fas fa-phone-alt"></i> Call Us</h3>
+        <p><i class="fas fa-phone"></i> +1 (888) 555-9876</p>
+        <p><i class="fas fa-fax"></i> +1 (888) 555-1234</p>
+        
+        <h3><i class="fas fa-envelope"></i> Email Us</h3>
+        <p><i class="fas fa-envelope"></i> hello@wanderlux.com</p>
+        <p><i class="fas fa-headset"></i> support@wanderlux.com</p>
+        
+        <h3><i class="fas fa-clock"></i> Business Hours</h3>
+        <p>Monday - Friday: 9AM - 8PM EST</p>
+        <p>Saturday: 10AM - 4PM EST</p>
+        <p>Sunday: Closed</p>
+      </div>
+      
+      <div class="contact-form-card">
+        <div class="form-header">
+          <i class="fas fa-comment-dots"></i>
+          <h3>Send Us a Message</h3>
+        </div>
+        <form id="contactForm">
+          <div class="input-row">
+            <div class="input-group">
+              <label>Your Name *</label>
+              <input type="text" id="contactName" placeholder="John Doe">
+            </div>
+            <div class="input-group">
+              <label>Email Address *</label>
+              <input type="email" id="contactEmail" placeholder="hello@example.com">
+            </div>
+          </div>
+          <div class="input-group">
+            <label>Subject</label>
+            <input type="text" id="contactSubject" placeholder="Trip inquiry / Support / Feedback">
+          </div>
+          <div class="input-group">
+            <label>Message *</label>
+            <textarea id="contactMsg" rows="4" placeholder="Tell us about your travel plans..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+          <div id="contactFeedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="map-container">
+      <h3><i class="fas fa-map"></i> Find Us Here</h3>
+      <iframe src="https://maps.google.com/maps?q=Times%20Square%2C%20New%20York%2C%20NY&t=&z=14&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo"><i class="fas fa-globe-americas"></i><span>WanderLux</span></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="social-icons"><i class="fab fa-facebook-f"></i><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i></div>
+    <div class="copyright"><p>© 2026 WanderLux Travel Agency | Developed by Bushra</p></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

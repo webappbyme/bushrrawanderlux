@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderLux | Trip Cost Calculator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo"><i class="fas fa-globe-americas"></i><span>WanderLux</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="calculator.html" class="active">Trip Cost</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <h1>Trip Cost Estimator</h1>
+    <p>Plan your dream vacation budget with our smart calculator</p>
+  </div>
+</section>
+
+<section class="calculator-section reveal">
+  <div class="container">
+    <div class="calculator-wrapper">
+      <div class="calculator-card">
+        <div class="calculator-header">
+          <i class="fas fa-calculator"></i>
+          <h3>Calculate Your Trip Cost</h3>
+        </div>
+        <div class="calculator-form">
+          <div class="input-group">
+            <label><i class="fas fa-map-marker-alt"></i> Destination</label>
+            <select id="destination">
+              <option value="Bali">Bali, Indonesia</option>
+              <option value="Paris">Paris, France</option>
+              <option value="Santorini">Santorini, Greece</option>
+              <option value="Maldives">Maldives</option>
+              <option value="Tokyo">Tokyo, Japan</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <div class="input-group">
+              <label><i class="fas fa-users"></i> Travellers</label>
+              <input type="number" id="travellers" min="1" value="2">
+            </div>
+            <div class="input-group">
+              <label><i class="fas fa-calendar-day"></i> Days</label>
+              <input type="number" id="days" min="1" value="5">
+            </div>
+          </div>
+          <div class="input-group">
+            <label><i class="fas fa-chart-line"></i> Travel Style</label>
+            <div class="style-options">
+              <label class="style-option">
+                <input type="radio" name="style" value="budget"> Budget
+              </label>
+              <label class="style-option">
+                <input type="radio" name="style" value="standard" checked> Standard
+              </label>
+              <label class="style-option">
+                <input type="radio" name="style" value="luxury"> Luxury
+              </label>
+            </div>
+          </div>
+          <button id="calculateBtn" class="btn-calculate">Calculate Cost <i class="fas fa-arrow-right"></i></button>
+          <div class="result-box" id="resultDisplay">
+            <i class="fas fa-dollar-sign"></i>
+            <span id="resultText">Enter your trip details</span>
+          </div>
+        </div>
+      </div>
+      <div class="calculator-info">
+        <h3>How It Works</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Base cost: $100 per person/day</li>
+          <li><i class="fas fa-check-circle"></i> Budget: 1x multiplier</li>
+          <li><i class="fas fa-check-circle"></i> Standard: 1.5x multiplier</li>
+          <li><i class="fas fa-check-circle"></i> Luxury: 2x multiplier</li>
+        </ul>
+        <div class="info-note">
+          <i class="fas fa-info-circle"></i>
+          <p>Prices are estimates and include accommodation, meals, and select activities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo"><i class="fas fa-globe-americas"></i><span>WanderLux</span></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="social-icons"><i class="fab fa-facebook-f"></i><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i></div>
+    <div class="copyright"><p>© 2026 WanderLux Travel Agency | Developed by Bushra</p></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

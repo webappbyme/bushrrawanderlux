@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="WanderLux Travel Agency - Experience luxury travel with personalized service, exclusive destinations, and unforgettable journeys worldwide.">
+  <meta name="keywords" content="luxury travel, wanderlux, holiday packages, tours, flights, hotels, honeymoon">
+  <meta name="author" content="Bushra">
+  <title>WanderLux | Luxury Travel Agency</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ==================== NAVIGATION BAR ==================== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <i class="fas fa-globe-americas"></i>
+      <span>WanderLux</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="calculator.html">Trip Cost</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO SLIDER SECTION ==================== -->
+<section class="hero-slider">
+  <div class="slider-container">
+    <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&h=800&fit=crop');">
+      <div class="hero-content">
+        <h1>Discover Your Next Adventure</h1>
+        <p>Luxury travel experiences crafted just for you</p>
+        <a href="services.html" class="btn btn-primary">Explore Destinations</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=1920&h=800&fit=crop');">
+      <div class="hero-content">
+        <h1>Tailored Holidays</h1>
+        <p>Experience the world in style with WanderLux</p>
+        <a href="calculator.html" class="btn btn-primary">Plan Your Trip</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1502920514313-52581002a659?w=1920&h=800&fit=crop');">
+      <div class="hero-content">
+        <h1>Unforgettable Journeys</h1>
+        <p>Your dream vacation starts here</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+  <button class="slider-btn prev" id="prevBtn">❮</button>
+  <button class="slider-btn next" id="nextBtn">❯</button>
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<!-- ==================== INTRODUCTION SECTION ==================== -->
+<section class="intro-section reveal">
+  <div class="container">
+    <div class="intro-content">
+      <span class="section-tag">Welcome to WanderLux</span>
+      <h2>Your Gateway to Extraordinary Travel</h2>
+      <p>At WanderLux, we believe that travel is more than just visiting new places—it's about creating memories that last a lifetime. With our expert team of travel consultants, we craft bespoke journeys that cater to your unique preferences. From luxury resorts to adventure expeditions, we ensure every detail is perfect.</p>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>10+</h3>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="stat-item">
+          <h3>5000+</h3>
+          <p>Happy Travelers</p>
+        </div>
+        <div class="stat-item">
+          <h3>50+</h3>
+          <p>Destinations</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FEATURED DESTINATIONS SECTION ==================== -->
+<section class="featured-section reveal">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Explore</span>
+      <h2>Featured Destinations</h2>
+      <p>Discover our most sought-after travel experiences</p>
+    </div>
+    <div class="destination-grid">
+      <div class="dest-card">
+        <div class="dest-image">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=500&h=350&fit=crop" alt="Bali Indonesia beautiful beach and temple">
+          <div class="dest-overlay">
+            <span class="dest-price">From $899</span>
+          </div>
+        </div>
+        <div class="dest-info">
+          <h3>Bali, Indonesia</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Island of the Gods</p>
+          <div class="dest-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <a href="calculator.html" class="btn-small">Book Now →</a>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-image">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500&h=350&fit=crop" alt="Eiffel Tower in Paris France">
+          <div class="dest-overlay">
+            <span class="dest-price">From $1299</span>
+          </div>
+        </div>
+        <div class="dest-info">
+          <h3>Paris, France</h3>
+          <p><i class="fas fa-map-marker-alt"></i> City of Love</p>
+          <div class="dest-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <a href="calculator.html" class="btn-small">Book Now →</a>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-image">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=500&h=350&fit=crop" alt="Santorini Greece blue domes and ocean view">
+          <div class="dest-overlay">
+            <span class="dest-price">From $1099</span>
+          </div>
+        </div>
+        <div class="dest-info">
+          <h3>Santorini, Greece</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Romantic Escape</p>
+          <div class="dest-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <a href="calculator.html" class="btn-small">Book Now →</a>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-image">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=500&h=350&fit=crop" alt="Maldives luxury overwater bungalow">
+          <div class="dest-overlay">
+            <span class="dest-price">From $1999</span>
+          </div>
+        </div>
+        <div class="dest-info">
+          <h3>Maldives</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Tropical Paradise</p>
+          <div class="dest-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <a href="calculator.html" class="btn-small">Book Now →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WHY CHOOSE US SECTION ==================== -->
+<section class="why-us reveal">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Advantages</span>
+      <h2>Why Choose WanderLux</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <i class="fas fa-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>Round-the-clock assistance for all your travel needs</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-gem"></i>
+        <h3>Luxury Stays</h3>
+        <p>Premium accommodations at exclusive rates</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3>Expert Guides</h3>
+        <p>Local experts to enhance your journey</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Safe Travels</h3>
+        <p>Comprehensive travel protection</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <i class="fas fa-globe-americas"></i>
+      <span>WanderLux</span>
+      <p>Luxury Redefined</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="social-icons">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-youtube"></i>
+    </div>
+    <div class="copyright">
+      <p>© 2026 WanderLux Travel Agency | Developed by Bushra</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
